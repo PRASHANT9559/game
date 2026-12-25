@@ -5,6 +5,12 @@ Working title | Pre-production | Gameplay aur hardware support abhi testing ke l
 
 Meera ki aakhri recording ek aise island se aayi hai jo har toofan ke baad apna raasta badal leta hai. Aarav ban kar uski talaash karo. Chhote hokar jadon mein ghuso, bade hokar raasta kholo aur faisla karo ki island ki kitni taakat lena theek hai.
 
+## Kaam kaise shuru karein
+
+- **Tum** — [Human guide](Human/README.md) mein setup aur bina coding ke playtest steps dekho.
+- **Coding model** — [Copy-paste prompt](AI/README.md) se start karo. [Task list](AI/Tasks.md) mein pehla goal apple aur gate hai.
+- **Dono** — [Progress](AI/Progress.md) par dekho kya bana, kya test hua aur agla kaam kya hai. Ye planning documents hain. Game chalane ke liye UE project aur build chahiye.
+
 ## Pehle ye padho
 
 1. [Game ka vision](Game-Concept/overview.md) aur [7 chapters ki kahani](Story.md)
