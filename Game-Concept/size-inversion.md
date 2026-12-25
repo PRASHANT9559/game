@@ -1,47 +1,18 @@
-# Size Inversion System
+# Apple, mango aur scale
 
-## Concept
+| Form | Design height | Normal ke relative | Ability |
+|---|---:|---:|---|
+| Tiny • apple | 1 ft | 1/6 | Roots, stealth, trap pin |
+| Normal | 6 ft | 1 | Tools, diary, conversation |
+| Giant • mango | 15 ft | 2.5 | Trunk push, heavy objects |
 
-Journey 2 ka rule: **badA chhota, chhota badA**.
-Hamare VR game me yeh fruit khaane se player ke saath hota hai.
+## Blueprint flow
 
-## 🍍 The Size Inversion Fruit
+UseFruit → target form select → feet ko ground par anchor karo → target capsule aur overhead space check karo → clear ho toh transition → inventory ek baar update karo → UI aur save state sync karo.
 
-### The Giant Mode (Bada Mango)
-- Bada mango khaate hi character **15 feet giant** ban jata hai.
-- VR me saare ped chhote dikhne lagte hain.
-- Bade animals se aasani se lad sakta hai, unhe uthakar phek sakta hai.
-- **Drawback:** Chhote raaste aur caves me nahi ja sakta.
+- Block hone par fruit consume mat karo. “Yahan jagah kam hai” aur nearest clearing ka hint do. Normal return free hai, tunnel mein auto-grow kabhi nahi.
+- Har size ka capsule, eye height, reach aur movement speed alag tune karo. Mesh badalne se collision khud sahi hai aisa assume mat karo.
+- PC par short blend aur reduced-motion fade do. VR mein user-triggered fade, tracking active aur calibrated floor rakho. Camera rig aur world scale ko ek saath multiply mat karo. Dono hands ki reach actual headset par test karo.
+- Agar player last apple waste kare toh source par replacement mile. Giant form mein cave entry block karo. Save load par unsafe position mile toh matching safe anchor use karo.
 
-### The Ant Mode (Chhota Apple)
-- Chhota apple khaate hi character **1 foot (chuhe ke barabar)** ho jata hai.
-- Ghaas jungle ban jati hai.
-- Normal snake **Anaconda** jaisa dikhta hai.
-- **Fayda:** Patton ke neeche chhup kar nikal sakta hai, cave ke chhote
-  cracks me ja sakta hai jahan bada khazana chhupa hai.
-
-## Gameplay Impact
-
-| Mode | Scale | Strength | Weakness |
-|------|-------|----------|----------|
-| Giant | 15 ft | Heavy combat, throw animals | Small paths blocked |
-| Normal | 6 ft | Balanced | — |
-| Ant | 1 ft | Stealth, secret areas | Vulnerable to everything |
-
-## Backend Logic
-
-```dart
-if (fruit.effectType == "MakeGiant") {
-  player.visualScale = 5.0;
-  player.canEnterSmallCaves = false;
-} else if (fruit.effectType == "MakeTiny") {
-  player.visualScale = 0.2;
-  player.canEnterSmallCaves = true;
-}
-```
-
-## 💡 Motion Sickness Note
-
-VR me scale achanak badalne par player ko comfortable transition chahiye
-(warna chakkar aa sakte hain). Isliye scale change ke saath ek short
-VFX + haptic feedback do.
+**Pass** — Teeno forms se height marker, pickup, teleport, low ceiling, checkpoint aur normal return test karo. Failed transform par inventory unchanged rahe.

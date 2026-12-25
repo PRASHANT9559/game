@@ -1,23 +1,23 @@
-# Mysterious Avatar Island — VR Game Docs
+# Echorya — The Living Island
 
-> **Concept:** Journey 2: The Mysterious Island + Avatar: The Way of Water ko mila kar
-> Unreal Engine 5 par bana ek procedural VR survival-adventure game.
->
-> **Source:** `Unreal Engine_ Game Aur Animation Tool.pdf` (48 pages)
+**Unreal Engine 5 · Single-player survival adventure · Windows PC aur PC VR**  
+Working title | Pre-production | Gameplay aur hardware support abhi testing ke liye planned hain.
 
----
+Meera ki aakhri recording ek aise island se aayi hai jo har toofan ke baad apna raasta badal leta hai. Aarav ban kar uski talaash karo. Chhote hokar jadon mein ghuso, bade hokar raasta kholo aur faisla karo ki island ki kitni taakat lena theek hai.
 
-## 🚀 Quick Start
+## Pehle ye padho
 
-- **Naya ho?** Pehle [workflow.md](workflow.md) padho — poora game flow diagrams me.
-- **Game design?** [Game-Concept/overview.md](Game-Concept/overview.md) se shuru karo.
-- **Coding?** [Levels/formulas.md](Levels/formulas.md) + [Beastman/work.md](Beastman/work.md).
-- **Optimization?** [Optimization/performance.md](Optimization/performance.md).
-- **Randomness samajhna hai?** [Random Systems](#-random-systems) section dekho.
+1. [Game ka vision](Game-Concept/overview.md) aur [7 chapters ki kahani](Story.md)
+2. [Pehla playable mission aur development order](workflow.md)
+3. [PC aur VR controls, camera, saves aur comfort](PC-VR.md)
+4. [Size badalne ke rules](Game-Concept/size-inversion.md) aur [mission generator](Missions/random-generator.md)
+5. [Production checklist aur playtest](Production.md) aur [performance budget](Optimization/performance.md)
 
----
+**Aaj ka pehla kaam** — UE5 mein ek kamra, ek apple aur ek chhota gate banao. Monitor aur headset dono se test karo ki apple lene ke baad gate se guzarna possible hai.
 
-## 📚 Complete Documentation Index (All 273 Files)
+## Purane ideas ka index
+
+Neeche original research notes hain. Inmein purane naam, film references, example code aur alternate rules milenge. Upar ke design docs aur unse linked updated rules ko priority do. [Purane workflow diagrams](workflow-archive.md) future experiments ke liye hain. Release ke liye apne characters, art, audio aur legally usable assets chahiye.
 
 > Har folder me **workflow.md** hai (system flow + Mermaid diagram).
 > Jahan randomness hai wahan **random-parts.md** ya per-animal
@@ -237,20 +237,7 @@ Jahan bhi randomness use hoti hai, wahan ka detailed parts breakdown:
 
 ---
 
-## 🎮 Game Formula (One Line)
-
-**10,000 procedural levels + Real-time time/weather sync + Beastman upgrades +
-Adaptive 4-armed boss + Pets & crafting = Unendingly replayable VR game.**
-
-## 🧩 Core Pillars
-
-1. **Procedural** — sab kuch math/seed se generate, koi GBs ka data nahi.
-2. **Dynamic** — har level par nayi jagah, naya behavior, naya mausam.
-3. **Emotional** — pets, taming, boss taunts, revenge loop.
-4. **Optimized** — sirf wahi load jo screen par dikhta hai.
-5. **Fail-safe** — internet na ho to PC time fallback, game kabhi rukta nahi.
-
-## 📊 Stats
+## Original upload ke stats
 
 | Item | Count |
 |------|-------|

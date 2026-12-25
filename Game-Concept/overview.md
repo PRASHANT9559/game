@@ -1,45 +1,15 @@
-# Game Concept — Overview
+# Echorya ka game design
 
-## The Mashup
+Ek hi jungle mein pehle snake ko door se dekho. Apple khane ke baad uski aankh tumhare barabar hai. Baad mein giant ban kar usi jagah gira hua trunk hatao. Player ko scale ka matlab duniya ke response se samajh aaye.
 
-**Journey 2: The Mysterious Island** + **Avatar: The Way of Water (Pandora)**
-ke worlds ko mila kar ek naya VR map.
+## Player baar baar kya karega?
 
-Yeh concept VR ke liye perfect hai kyunki VR ka asli maza do cheezon me aata hai:
+Meera ka clue pakdo → jagah padho → size ya companion se raasta chuno → danger se niklo → ek permanent world change dekho → naya clue pao. Har major route mein ek familiar landmark rakho jo teeno sizes mein pehchana ja sake.
 
-1. **Visual Scale** — badi aur khubsurat cheezein dekhna.
-2. **Exploration** — ek nayi duniya ko explore karna.
+- **Exploration** — Beach par toota radio tower, jungle mein safed jaden, caves mein teen sur wali crystals. Navigation ke liye silhouette aur sound dono do.
+- **Survival** — Pehle health, hiding aur safe shelter. Hunger, crafting aur weather tab add karo jab woh route ka decision badlein.
+- **Companion** — Kairo khatre ki taraf kaan karta hai. Rescue ke baad whistle par distraction deta hai. Agar woh phans jaye toh safe anchor par wapas aaye.
+- **Mutation** — Demo ke baad 3 active slots test karo. Gecko grip se climb kar sakte ho par heavy weapon chhodna padega. Armour defence badhata hai aur sprint ghataata hai. Camp par changes undo ho sakein.
+- **Progression** — Story clues se regions unlock honge. [Endless mode](../Levels/progression.md) independent hai. Campaign mein real clock, internet ya random loot ki wajah se story block na ho.
 
-## Visual Look
-
-- Upar se jannat jaisa khubsurat island.
-- Raat me **jaadui / bioluminescent**.
-- Avatar ke Pandora jaisa glow: neon blue, green, pink.
-- Journey 2 ke mystery + Avatar 2 ke ocean ka mix.
-
-## Gameplay Fantasy
-
-Player VR headset pehan kar:
-
-- Island par ghoom sakta hai.
-- Pedon par chadh sakta hai.
-- Samundar me dive kar sakta hai.
-- Giant creatures (Ikran, Ilu, Tulkun) ke saath interact kar sakta hai.
-- Floating mountains par ud sakta hai.
-
-## Positioning
-
-Yeh game **"Virtual Tourism"** se aage ja kar ek hardcore
-**Survival-Adventure** hai:
-
-> Log ise gaming se zyada "ek nayi duniya ghumne" ke liye khareedenge.
-> Isliye visuals par sabse zyada dhyan dena hai.
-
-## Core Loop
-
-1. Naya level load (procedural).
-2. Mission mile (random).
-3. Explore + survive + craft.
-4. Boss/loot/reward.
-5. Naya equipment/upgrade.
-6. Repeat — har baar naya experience.
+[Story](../Story.md) · [Controls](../PC-VR.md) · [Demo](../workflow.md)

@@ -1,56 +1,14 @@
-# Level Progression — 0 se 10,000
+# Progression
 
-## Level 1–100 — The Dawn 🌅
+[Seven chapters](../Story.md) main campaign hain. First mission mein hi size change aur companion milte hain. Storm events story triggers se chalte hain. Player ke local time se mandatory area kabhi lock na ho.
 
-- Island par mausam saaf hai (Journey 2 style).
-- Sirf 2–3 **green snakes** hain, wo bhi slow.
-- Mangoes aur apples aasani se mil jate hain.
-- Player VR controls se familiar hota hai.
-- **Focus:** Tutorial + exploration + comfortable VR.
+## Optional Endless • 10,000 seeds
 
-## Level 100–1000 — The Explorer 🧭
+| Runs | Naya challenge |
+|---|---|
+| 1–10 | Ek mechanic aur clear escape |
+| 11–30 | Stealth aur alternate routes |
+| 31–50 | Changing cover aur rescue |
+| 51+ | Mixed encounters, weather aur optional rare rewards |
 
-- Snakes ki sankhya badhne lagti hai.
-- Naye animals appear hote hain.
-- Random missions ka variety samajh aati hai.
-- Crafting aur pet system unlock hota hai.
-
-## Level 1000–5000 — The Pandora Shift 🌌
-
-- **Raat ka waqt shuru** ho chuka hai.
-- Bioluminescent plants chamak rahe hain.
-- Code ne bade predators (Avatar ke wild animals) active kar diye hain.
-- Fruits **poisonous** bhi ho sakte hain — scan karke khana hoga.
-- **Focus:** Night survival + poison risk + stronger enemies.
-
-## Level 5000–10000 — The Extreme Survival 🌊⚡
-
-- Island par har waqt **toofan, baarish aur bijli**.
-- Samundar me giant creatures hain.
-- Snakes ki sankhya **50+** aur poison 2x tezi se health kam karta hai.
-- Floating mountains par chalne ke liye **Glider Suit** ka perfect use.
-- **Focus:** Hardcore survival, boss fights, tsunami events.
-
-## Every 500th Level — Cataclysm 🌊
-
-- Har 500th level ek **"Maha-toofan"** level hoga.
-- Giant tsunami uthti hai aur island doobne lagta hai.
-- Player ko bhagna nahi hai — paani me tairna ya floating mountains par
-  koodna hai.
-- **Optimization:** Naya map load nahi hota, sirf water height vector
-  badhta hai.
-
-## Progression Summary Table
-
-| Range | Name | Mood | Difficulty |
-|-------|------|------|------------|
-| 1–100 | The Dawn | Sunny, calm | ⭐ |
-| 100–1000 | The Explorer | Adventure | ⭐⭐ |
-| 1000–5000 | Pandora Shift | Night, magical | ⭐⭐⭐ |
-| 5000–10000 | Extreme Survival | Storm, chaos | ⭐⭐⭐⭐⭐ |
-| Every 500th | Cataclysm | Tsunami | ⭐⭐⭐⭐ |
-
-## 💡 Replay Value
-
-Ek hi level alag samay par alag experience dega — Level 500 subah aasan,
-raat ko darawna.
+Har 500th run par flood variant tabhi do jab safe high ground aur dono modes ke accessible routes validate hon. Warning ke baad checkpoint do. [Enemy limits](formulas.md) apply rahengi. 10,000 seeds alag handcrafted missions ki guarantee nahi hain.

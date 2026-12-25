@@ -1,65 +1,19 @@
-# Performance Optimization Guide
+# Performance targets aur measurement
 
-## Target
+Proposed starting targets. Abhi measured FPS ya RAM saving available nahi hai.
 
-- **90+ FPS** VR me (warna motion sickness).
-- 16GB RAM wale normal gaming PC par bhi smooth.
-- Standalone VR headsets (Quest) par bhi chal sake.
+| Mode | Test target | Frame time |
+|---|---|---|
+| Monitor 1080p | 60 fps | 16.67 ms |
+| PC VR headset 90 Hz | 90 fps | 11.11 ms |
+| Supported 72 Hz mode | 72 fps | 13.89 ms |
 
-## Key Techniques
+Same packaged build par beach, dense grass, transformation aur bridge scene teen baar chalao. CPU game thread, render thread, GPU time, peak memory, frame spikes aur VR dropped/reprojected frames log karo. Unreal Insights, stat unit aur headset runtime timing use karo.
 
-### 1. Jitna Dikhega Utna Load Hoga
-- Frustum culling + occlusion culling + world partition.
-- Off-screen actors → de-spawn.
-- Door objects → low-poly HLOD.
+- Desktop aur VR quality presets alag. VR baseline mein simple lighting, emissive plants, limited shadows aur foliage LOD test karo. Expensive rendering features ko hardware par compare karke enable karo.
+- Door ke AI updates kam karo. Sirf camera se bahar jaane par quest actor destroy mat karo. Mission state streaming se independent rakho.
+- Budget miss ho toh sabse expensive pass identify karo, ek setting badlo aur same route repeat karo. Clues aur hiding cover low settings par bhi visible rahein.
 
-### 2. Asset Optimization
-- Textures ka size limit.
-- Shared materials (material instances).
-- Nanite for high-poly, LOD for others.
-
-### 3. Lighting
-- Lumen real-time hai, lekin VR me expensive ho sakta hai.
-- Static lighting + baked GI ka mix use karo jahan possible ho.
-- Bioluminescence ke liye emissive materials (light sources kam).
-
-### 4. Physics
-- Complex collision avoid karo.
-- Simple capsules/boxes for AI.
-- Physics objects ko sleep state me bhejo.
-
-### 5. AI Optimization
-- NavMesh ka size limit.
-- Door ke AI ko tick se hatao.
-- Behavior tree optimization.
-
-## VR-Specific
-
-| Problem | Solution |
-|---------|----------|
-| Motion sickness | 90/120 FPS lock, comfort options |
-| GPU overload | Foveated rendering, fixed foveated |
-| CPU spikes | Async loading, shader warmup |
-| Latency | Late-latching, prediction |
-
-## Profiling Tools
-
-- `stat fps` — frame rate
-- `stat unit` — CPU/GPU breakdown
-- `stat rhi` — rendering
-- Unreal Insights — deep profiling
-
-## Checklist ✅
-
-- [ ] World Partition enabled
-- [ ] Max Draw Distance set
-- [ ] LOD/HLOD configured
-- [ ] Texture sizes optimized
-- [ ] 90 FPS target tested on low-end PC
-- [ ] Shader compilation warmup done
-- [ ] No runtime hitches
-
-## 💡 Golden Rule
-
-Graphics acche banana ek baat hai, lekin unhe **kam se kam RAM par smooth**
-chalana hi asli programmer ka kaam hai.
+| Build / CPU / GPU / headset | Mode / resolution | Scene | p95 CPU / GPU ms | Drops | Result |
+|---|---|---|---|---|---|
+| Pending | — | — | — | — | Untested |

@@ -1,72 +1,20 @@
-# Level Generation Formulas
+# Endless mode ke starting rules
 
-## Core Formulas
+Campaign ke encounters designer place karega. Endless mein N positive integer hai. Ye tuning defaults hain, hardware benchmarks nahi.
 
-### 1. Snake Count
-
-```
-Snakes_Count = (Level_Number * 0.05) + 3
-```
-
-- Level 1 → 3 snakes
-- Level 1000 → 53 snakes
-- Level 10000 → 503 snakes
-
-### 2. Snake Speed
-
-```
-Snake_Speed = Base_Speed + (Level_Number * 0.1)
+```text
+tier = floor((N - 1) / 10)
+activeSnakeCap = min(3 + tier, 8)
+snakeSpeedCmPerSec = min(150 + 10 * tier, 240)
 ```
 
-Har level par speed thodi badhti hai.
+| N | Max active | Speed cm/s |
+|---|---:|---:|
+| 1 | 3 | 150 |
+| 11 | 4 | 160 |
+| 51 | 8 | 200 |
+| 10000 | 8 | 240 |
 
-### 3. Mission Type
+Cap ek upper limit hai. Valid spawn points kam hon toh kam enemies rakho. Player ke saamne spawn mat karo. Late difficulty mein routes, cover aur predator timing change karo. Attack warning window ko safe rakho.
 
-```
-Mission_Type = Level_Number % 5
-```
-
-- 0 → Rescue
-- 1 → Collect
-- 2 → Survive
-- 3 → Decode
-- 4 → Hunt
-
-### 4. Attack Power / Difficulty Modifier
-
-```
-Difficulty = 1 + (Level_Number / 1000)
-```
-
-Level 5000 par difficulty 6x.
-
-## Pseudocode (UE5 Adaptation)
-
-```cpp
-// Aapki Flutter wali logic ka 3D backend adaptation
-void generateLevel(int levelNumber) {
-    // Level number ke hisaab se coordinates automatically change honge
-    int randomX = (levelNumber * 150) % maxIslandWidth;
-    int randomY = (levelNumber * 230) % maxIslandLength;
-
-    // Dushman ki sankhya aur speed
-    int snakeCount = (levelNumber / 10) + 2;
-    double snakeSpeed = 300.0 + (levelNumber * 0.5);
-
-    // Engine command: is jagah par is speed wala snake spawn karo
-    spawnEnemy("SnakeClass", Position(randomX, randomY), snakeSpeed);
-}
-```
-
-## Blueprint Alternative (No Code)
-
-- **Random Stream** node → Seed = Level Number
-- **Modulo (%)** node → Mission type
-- **Vector Math** → random coordinates
-- **Spawn Actor from Class** → enemies, fruits, tools
-
-## Important Notes
-
-- Ek hi level dobara khelne par **same layout** milega (seed fixed).
-- Level 501 par sab kuch badal jayega.
-- Engine ko har frame recalculate nahi karna — sirf level start par.
+Mission choose karne ke liye [validated templates](../Missions/random-generator.md) use karo. Save mein seed, generator version aur resolved mission IDs rakho.
